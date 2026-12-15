@@ -35,3 +35,13 @@ test("unknown model and unsafe paths fail before inference", () => {
   assert.equal(execute(["--model", "absent", "explain", "x"]).status, 1);
   assert.equal(execute(["review", "x", "../bad"]).status, 1);
 });
+
+test("a pager closing the output early does not crash the CLI", () => {
+  const source = [
+    'process.argv = ["node", "src/cli.js", "--demo"]',
+    'await import("./src/cli.js")',
+    'process.stdout.emit("error", Object.assign(new Error("closed"), { code:"EPIPE" }))'
+  ].join("; ");
+  const child = spawnSync(process.execPath, ["--input-type=module", "-e", source], { encoding: "utf8", timeout: 8000 });
+  assert.equal(child.status, 0, child.stderr);
+});

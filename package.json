@@ -1,6 +1,6 @@
 {
   "name": "support-ai-code-community",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "Apache-2.0",
   "description": "Support AI™ Code · Terminal coding agent for local and OpenAI-compatible models.",
   "type": "module",

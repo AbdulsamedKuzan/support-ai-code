@@ -8,6 +8,13 @@ import { roles, run } from "./agent.js";
 import { validate, safeName } from "./paths.js";
 import { clean, mint, muted, line, header, help, diff, report } from "./terminal.js";
 
+// A pager can close the output early. End input cleanly so accepted drafts
+// still reach the normal save path.
+process.stdout.on("error", error => {
+  if (error.code !== "EPIPE") throw error;
+  process.stdin.destroy();
+});
+
 const { version } = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8"));
 const files = new Map(), baseline = new Map(), history = [];
 

@@ -15,8 +15,8 @@ const title = "Support AI™ Code";
 export const line = s => process.stdout.write(s + "\n");
 
 export function header(version) {
-  line("\n  " + mint("╭─╮") + "   " + bold(title) + "  " + muted("v" + version));
-  line("  " + mint("╰─╯") + "   " + muted("Community  /  Terminal"));
+  line("\n  " + mint("</>") + "  " + bold(title) + "  " + muted("v" + version));
+  line("       " + muted("Community  /  Terminal"));
 }
 export function help() {
   line("\n  " + bold("Ajanlar"));
