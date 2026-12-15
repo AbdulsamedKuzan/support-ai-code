@@ -1,0 +1,14 @@
+node_modules/
+.env*
+*.log
+*.p8
+*.key
+*.pem
+*.pfx
+*.p12
+*.gguf
+*.safetensors
+*.patch
+.DS_Store
+coverage/
+dist/

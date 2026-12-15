@@ -1,0 +1,23 @@
+{
+  "name": "support-ai-code-community",
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "description": "Support AI™ Code · Terminal coding agent for local and OpenAI-compatible models.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "code": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "diff": "9.0.0"
+  },
+  "repository": "github:AbdulsamedKuzan/support-ai-code",
+  "bin": {
+    "sac-community": "src/cli.js"
+  }
+}

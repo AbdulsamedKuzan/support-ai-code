@@ -1,0 +1,10 @@
+Support AI™ Code Community
+Copyright 2026 K·AION
+
+This terminal edition includes adapted SAC tool parsing, history compaction
+and file safety checks. It is distributed under the Apache License, Version
+2.0. The Support AI™ name and marks remain with their respective owners.
+See section 6 of the license.
+
+jsdiff is installed by npm under BSD-3-Clause. The installed package includes
+its copyright notice and license. No model weights are included.
